@@ -1211,7 +1211,7 @@ fn profile_section() -> Element(Nil) {
         // Bio
         html.p([class("text-gray-400 text-sm leading-relaxed mb-6")], [
           element.text(
-            "25 years old studying videogame design with a passion for creating experiences that bring together technical and artistic skills.",
+            "26 years old studying videogame design with a passion for creating experiences that bring together technical and artistic skills.",
           ),
         ]),
         // Skills tags
