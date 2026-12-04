@@ -764,7 +764,7 @@ fn about_view() -> Element(Nil) {
               ]),
               html.p([class("text-gray-300 leading-relaxed mb-6")], [
                 element.text(
-                  "I'm a 25-year-old passionate about videogame design, currently studying to turn my love for games into a career. I believe in creating experiences that bring together technical excellence and artistic vision.",
+                  "I'm a 26-year-old passionate about videogame design, currently studying to turn my love for games into a career. I believe in creating experiences that bring together technical excellence and artistic vision.",
                 ),
               ]),
               html.p([class("text-gray-300 leading-relaxed mb-8")], [
