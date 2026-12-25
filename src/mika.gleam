@@ -318,6 +318,19 @@ fn carousel_init_script() -> Element(Nil) {
 
           img.replaceWith(iframe);
         });
+        
+        // Replace images with iframes
+        scrollContainer.querySelectorAll('img[alt^=\"Gameplay:\"]').forEach(function(img) {
+          var imgId = img.alt.replace('Gameplay:', '').trim();
+
+          var iframe = document.createElement('iframe');
+          iframe.src = imgId;
+          iframe.title = 'Gif';
+          iframe.allowFullscreen = true;
+          iframe.className = 'carousel gif';
+
+          img.replaceWith(iframe);
+        });
 
         // Find all carousel slides
         var slides = scrollContainer.querySelectorAll('img, iframe, video');
