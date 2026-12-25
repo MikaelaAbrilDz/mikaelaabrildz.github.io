@@ -149,8 +149,7 @@ body {
   padding-bottom: 1rem;
   margin: 0;
   -ms-overflow-style: none;
-  scrollbar-width: none;
-  justify-content: center;
+  scrollbar-width: none
 }
 
 /* Hide scrollbar for cleaner look */
