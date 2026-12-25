@@ -301,7 +301,7 @@ fn carousel_init_script() -> Element(Nil) {
         var scrollContainer = carousel.querySelector('p');
         if (!scrollContainer) return;
 
-        var images = scrollContainer.querySelectorAll('img');
+        var images = scrollContainer.querySelectorAll('img, iframe');
         if (images.length <= 1) return;
 
         // Create prev button
