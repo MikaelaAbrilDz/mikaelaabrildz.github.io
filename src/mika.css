@@ -142,7 +142,6 @@ body {
 /* The paragraph inside carousel becomes the scrolling container */
 .carousel > p {
   display: flex;
-  flex: 1 1 auto;
   justified: center;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -161,7 +160,6 @@ body {
 }
 
 .carousel iframe {
-  display: block;
   flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
@@ -175,7 +173,6 @@ body {
 }
 
 .carousel-video {
-  display: block;
   flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
