@@ -298,7 +298,7 @@ fn carousel_init_script() -> Element(Nil) {
     "
     document.addEventListener('DOMContentLoaded', function() {
       document.querySelectorAll('.carousel').forEach(function(carousel) {
-        var scrollContainer = carousel.querySelector('p');
+        var scrollContainer =   carousel.querySelector('.carousel-track') || carousel.querySelector('p');
         if (!scrollContainer) return;
 
         var images = scrollContainer.querySelectorAll('img, iframe');
