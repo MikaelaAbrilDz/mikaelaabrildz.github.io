@@ -172,7 +172,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-.carousel-video {
+.carousel video {
   flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
