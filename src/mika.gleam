@@ -292,7 +292,7 @@ fn page_layout(title: String, content: Element(Nil)) -> Element(Nil) {
   ])
 }
 
-fn YOUTUBE_SHORT(id: String) -> Element(Nil) {
+fn youtube_short(id: String) -> Element(Nil) {
   html.div(
     [class("youtube-short")],
     [
