@@ -187,13 +187,14 @@ body {
 
 /* Each image is a carousel slide */
 .carousel img {
-  flex: 0 0 calc(100% - 1rem);
-  width: calc(100% - 1rem);
-  height: auto;
-  max-height: 65vh;
-  object-fit: contain;
-  scroll-snap-align: center;
-  border-radius: 0.75rem;
+  flex: 0, 0, auto;
+  height: min(560px, 75vh);
+  width: auto;
+  aspect-ratio: 9 / 16;
+  max-height: 75vh;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
 }
