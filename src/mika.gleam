@@ -314,7 +314,7 @@ fn carousel_init_script() -> Element(Nil) {
           iframe.title = 'YouTube Short';
           iframe.allowFullscreen = true;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-          iframe.className = 'carousel-video';
+          iframe.className = 'carousel video';
 
           img.replaceWith(iframe);
         });
