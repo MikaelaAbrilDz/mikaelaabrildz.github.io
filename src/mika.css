@@ -150,6 +150,7 @@ body {
   margin: 0;
   -ms-overflow-style: none;
   scrollbar-width: none;
+  justify-content: center;
 }
 
 /* Hide scrollbar for cleaner look */
