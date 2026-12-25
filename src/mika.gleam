@@ -322,7 +322,7 @@ fn carousel_init_script() -> Element(Nil) {
         // Find all carousel slides
         var slides = scrollContainer.querySelectorAll('img, iframe, video');
 
-        if (slides.length <= 1) return;
+        if (scrollContainer.scrollWidth <= scrollContainer.clientWidth) return;
 
         // Create previous button
         var prevBtn = document.createElement('button');
