@@ -199,6 +199,12 @@ body {
 .carousel img:hover {
   transform: scale(1.02);
 }
+.carousel video:hover {
+  transform: scale(1.02);
+}
+.carousel iframe:hover {
+  transform: scale(1.02);
+}
 
 /* Navigation arrows for desktop users without trackpads */
 .carousel-nav {
