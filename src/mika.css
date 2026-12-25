@@ -159,11 +159,12 @@ body {
 }
 
 .carousel iframe {
-  flex: 0 0 calc(100% - 1rem);
-  width: 50%;
+  height: min(560px, 75vh);
+  width: auto;
   aspect-ratio: 9 / 16;
-  height: auto;
-  border: none;
+  max-height: 75vh;
+  flex: 0 0 auto;
+  border: 0;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
