@@ -137,6 +137,7 @@ body {
   border-radius: 1rem;
   padding: 1rem;
   border: 1px solid rgba(75, 85, 99, 0.3);
+  justified: center;
 }
 
 /* The paragraph inside carousel becomes the scrolling container */
