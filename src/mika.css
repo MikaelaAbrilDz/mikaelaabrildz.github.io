@@ -160,7 +160,7 @@ body {
 
 .carousel iframe {
   flex: 0 0 100%;
-  width: 100%;
+  width: 50%;
   aspect-ratio: 9 / 16;
   height: auto;
   border: none;
