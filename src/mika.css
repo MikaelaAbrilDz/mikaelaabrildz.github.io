@@ -159,6 +159,8 @@ body {
 }
 
 .carousel iframe {
+  display: block;
+  flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
   aspect-ratio: 9 / 16;
@@ -171,6 +173,8 @@ body {
 }
 
 .carousel-video {
+  display: block;
+  flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
   aspect-ratio: 9 / 16;
