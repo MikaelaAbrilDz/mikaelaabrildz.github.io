@@ -158,6 +158,17 @@ body {
   display: none;
 }
 
+.carousel iframe {
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  height: auto;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
 /* Each image is a carousel slide */
 .carousel img {
   flex: 0 0 calc(100% - 1rem);
