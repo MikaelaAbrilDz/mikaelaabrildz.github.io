@@ -292,6 +292,29 @@ fn page_layout(title: String, content: Element(Nil)) -> Element(Nil) {
   ])
 }
 
+fn youtube_short(id: String) -> Element(Nil) {
+  html.div(
+    [class("youtube-short")],
+    [
+      html.iframe(
+        [
+          attribute.attribute(
+            "src",
+            "https://www.youtube.com/embed/" <> id,
+          ),
+          attribute.attribute("title", "YouTube Short"),
+          attribute.attribute("allowfullscreen", ""),
+          attribute.attribute(
+            "allow",
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
+          ),
+        ],
+        [],
+      ),
+    ],
+  )
+}
+
 fn carousel_init_script() -> Element(Nil) {
   html.script(
     [],
