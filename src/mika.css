@@ -141,6 +141,8 @@ body {
 
 /* The paragraph inside carousel becomes the scrolling container */
 .carousel > p {
+  display: flex;
+  flex: 1 1 auto;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
