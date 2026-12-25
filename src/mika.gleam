@@ -313,6 +313,7 @@ fn carousel_init_script() -> Element(Nil) {
           iframe.src = 'https://www.youtube.com/embed/' + videoId;
           iframe.title = 'YouTube Short';
           iframe.allowFullscreen = true;
+          iframe.mute = 1;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
           iframe.className = 'carousel video';
 
