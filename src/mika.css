@@ -169,6 +169,14 @@ body {
   transition: transform 0.3s ease;
 }
 
+.carousel-video {
+  width: 315px;
+  height: 560px;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 12px;
+}
+
 /* Each image is a carousel slide */
 .carousel img {
   flex: 0 0 calc(100% - 1rem);
@@ -253,6 +261,8 @@ body {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+
 
 /* Hide arrows when only one image */
 .carousel:has(> p > img:only-child) .carousel-nav {
