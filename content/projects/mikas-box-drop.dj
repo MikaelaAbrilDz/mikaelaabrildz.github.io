@@ -2,14 +2,9 @@
 # Mika's Box Drop
 
 ::: carousel
-![Gameplay]()
+![Gameplay](/kiss.gif)
 :::
-<iframe width="315" height="560"
-src="https://www.youtube.com/embed/gv23ECO3MiY"
-title="YouTube video player"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-allowfullscreen></iframe>
+
 - Simple box stacking game.
 - Intuitive and adictive.
 - Made in Unity.
