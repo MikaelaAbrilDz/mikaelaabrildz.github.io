@@ -292,25 +292,6 @@ fn page_layout(title: String, content: Element(Nil)) -> Element(Nil) {
   ])
 }
 
-fn youtube_short(id: String) -> Element(Nil) {
-  html.div(
-    [class("youtube-short")],
-    [
-      html.iframe([
-        attribute.attribute(
-          "src",
-          "https://www.youtube.com/embed/" <> id,
-        ),
-        attribute.attribute("title", "YouTube Short"),
-        attribute.attribute("allowfullscreen", ""),
-        attribute.attribute(
-          "allow",
-          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
-        ),
-      ]),
-    ],
-  )
-}
 
 fn carousel_init_script() -> Element(Nil) {
   html.script(
@@ -318,13 +299,32 @@ fn carousel_init_script() -> Element(Nil) {
     "
     document.addEventListener('DOMContentLoaded', function() {
       document.querySelectorAll('.carousel').forEach(function(carousel) {
-        var scrollContainer =   carousel.querySelector('.carousel-track') || carousel.querySelector('p');
+        var scrollContainer =
+          carousel.querySelector('.carousel-track') ||
+          carousel.querySelector('p');
+
         if (!scrollContainer) return;
 
-        var images = scrollContainer.querySelectorAll('img, iframe');
-        if (images.length <= 1) return;
+        // Replace YouTube Short placeholder images with iframes
+        scrollContainer.querySelectorAll('img[alt^=\"YOUTUBE_SHORT:\"]').forEach(function(img) {
+          var videoId = img.alt.replace('YOUTUBE_SHORT:', '').trim();
 
-        // Create prev button
+          var iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube.com/embed/' + videoId;
+          iframe.title = 'YouTube Short';
+          iframe.allowFullscreen = true;
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.className = 'carousel-video';
+
+          img.replaceWith(iframe);
+        });
+
+        // Find all carousel slides
+        var slides = scrollContainer.querySelectorAll('img, iframe, video');
+
+        if (slides.length <= 1) return;
+
+        // Create previous button
         var prevBtn = document.createElement('button');
         prevBtn.className = 'carousel-nav carousel-nav-prev';
         prevBtn.setAttribute('aria-label', 'Previous image');
@@ -339,21 +339,26 @@ fn carousel_init_script() -> Element(Nil) {
         carousel.appendChild(prevBtn);
         carousel.appendChild(nextBtn);
 
-        // Click handlers
+        // Navigation handlers
         prevBtn.addEventListener('click', function() {
-          var scrollAmount = scrollContainer.clientWidth;
-          scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+          scrollContainer.scrollBy({
+            left: -scrollContainer.clientWidth,
+            behavior: 'smooth'
+          });
         });
 
         nextBtn.addEventListener('click', function() {
-          var scrollAmount = scrollContainer.clientWidth;
-          scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+          scrollContainer.scrollBy({
+            left: scrollContainer.clientWidth,
+            behavior: 'smooth'
+          });
         });
       });
     });
-  ",
+    ",
   )
 }
+
 
 // ============================================================================
 // SVG Icons
