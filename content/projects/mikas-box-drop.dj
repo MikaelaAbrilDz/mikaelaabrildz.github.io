@@ -2,19 +2,7 @@
 # Mika's Box Drop
 
 ::: carousel
-<div class="carousel-track">
-
-<iframe
-  width="315"
-  height="560"
-  src="https://www.youtube.com/embed/gv23ECO3MiY"
-  title="YouTube Short"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowfullscreen>
-</iframe>
-
-</div>
+[YOUTUBE_SHORT:gv23ECO3MiY]
 :::
 
 - Simple box stacking game.
