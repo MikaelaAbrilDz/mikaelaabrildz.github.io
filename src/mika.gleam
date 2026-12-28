@@ -818,7 +818,6 @@ fn about_view() -> Element(Nil) {
                 skill_card("Unity", "Game Engine"),
                 skill_card("C#", "Programming"),
                 skill_card("Game Design", "Design"),
-                skill_card("Level Design", "Design"),
                 skill_card("UI/UX", "Design"),
                 skill_card("Prototyping", "Development"),
               ]),
