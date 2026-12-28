@@ -1126,9 +1126,9 @@ fn platform_badge_color(project: ProjectMetadata) -> String {
 
 fn platform_label(project: ProjectMetadata) -> String {
   case project.section_order {
-    1 -> "Mobile Game"
-    2 -> "PC Game"
-    _ -> "Game"
+    1 -> "On progress"
+    2 -> "Mobile"
+    _ -> "PC"
   }
 }
 
