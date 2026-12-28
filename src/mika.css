@@ -172,7 +172,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-.carousel video {
+.carousel videoVer {
   flex: 0, 0, auto;
   justified: center;
   height: min(560px, 75vh);
@@ -185,6 +185,18 @@ body {
   transition: transform 0.3s ease;
 }
 
+.carousel videoHor {
+  flex: 0, 0, auto;
+  justified: center;
+  height: min(560px, 75vh);
+  width: auto;
+  aspect-ratio: 16 / 9;
+  max-height: 75v
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
 /* Each image is a carousel slide */
 .carousel img {
   flex: 0, 0, auto;
@@ -202,7 +214,11 @@ body {
 .carousel img:hover {
   transform: scale(1.02);
 }
-.carousel video:hover {
+.carousel videoVer:hover {
+  transform: scale(1.02);
+}
+
+.carousel videoHor:hover {
   transform: scale(1.02);
 }
 .carousel iframe:hover {
