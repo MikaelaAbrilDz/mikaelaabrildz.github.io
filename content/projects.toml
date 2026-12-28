@@ -1,10 +1,25 @@
 # Projects Configuration
 # Define your projects here with their display settings
 # Projects are organized into sections with titles
+[[section]]
+title = "ON PROGRESS"
+order = 1
+
+[[project]]
+slug = "pair-at-sea"
+title = "Pair at Sea"
+description = "A crew management game where you manage your own pirate crew."
+bg_color = "bg-gradient-to-b from-blue-900 to-green-400"
+thumbnail = "flying-rocket.jpg"
+display_type = ""
+section_order = 1
+project_order = 1
+roles = ["Game Design", "Programming"]
+build_path = "/Build-Rocket/Build/Build-Rocket"
 
 [[section]]
 title = "MOBILE GAMES"
-order = 1
+order = 2
 
 [[project]]
 slug = "the-flying-rocket"
@@ -13,7 +28,7 @@ description = "An arcade mobile game about infiltrating a mothership with innnov
 bg_color = "bg-gradient-to-b from-blue-900 to-green-400"
 thumbnail = "flying-rocket.jpg"
 display_type = ""
-section_order = 1
+section_order = 2
 project_order = 1
 roles = ["Game Design", "Programming"]
 build_path = "/Build-Rocket/Build/Build-Rocket"
@@ -25,13 +40,13 @@ description = "Simple mobile game about stacking boxes."
 bg_color = "bg-gradient-to-b from-blue-900 to-green-400"
 thumbnail = "mikas-box-drop.png"
 display_type = ""
-section_order = 1
+section_order = 2
 project_order = 2
 roles = ["Game Design", "Programming", "2D Art", "Music"]
 
 [[section]]
 title = "PC GAMES"
-order = 2
+order = 3
 
 [[project]]
 slug = "ravioli-ravioli"
@@ -40,6 +55,6 @@ description = "A funny PC game about hitting clients in an italian restaurant."
 bg_color = "bg-gradient-to-b from-yellow-200 to-yellow-400"
 thumbnail = "ravioli-ravioli.png"
 display_type = "chef"
-section_order = 2
+section_order = 3
 project_order = 1
 roles = ["Game Design", "Programming", "3D Modelling", "Rigging", "3D Animation"]
