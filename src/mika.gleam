@@ -310,7 +310,7 @@ fn carousel_init_script() -> Element(Nil) {
           var videoId = img.alt.replace('YOUTUBE_SHORT:', '').trim();
 
           var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1;
+          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1';
           iframe.title = 'YouTube Short';
           iframe.allowFullscreen = true;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
@@ -324,7 +324,7 @@ fn carousel_init_script() -> Element(Nil) {
           var videoId = img.alt.replace('YOUTUBE_VID:', '').trim();
 
           var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1;
+          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1';
           iframe.title = 'YouTube Vid';
           iframe.allowFullscreen = true;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
