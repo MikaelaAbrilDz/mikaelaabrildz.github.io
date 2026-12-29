@@ -209,14 +209,14 @@ body {
 .carousel img:hover {
   transform: scale(1.02);
 }
-.carousel videoVer:hover {
+.carousel.videoVer:hover {
   transform: scale(1.02);
 }
 
-.carousel videoHor:hover {
+.carousel.videoHor:hover {
   transform: scale(1.02);
 }
-.carousel iframe:hover {
+.carousel.iframe:hover {
   transform: scale(1.02);
 }
 
