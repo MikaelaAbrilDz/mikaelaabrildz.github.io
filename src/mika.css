@@ -164,7 +164,6 @@ body {
   justified: center;
   height: min(560px, 75vh);
   width: auto;
-  aspect-ratio: 9 / 16;
   max-height: 75vh;
   border: 0;
   border-radius: 12px;
