@@ -173,7 +173,6 @@ body {
 
 .carousel videoVer {
   flex: 0, 0, auto;
-  justified: center;
   height: min(560px, 75vh);
   width: auto;
   aspect-ratio: 9 / 16;
@@ -186,11 +185,10 @@ body {
 
 .carousel videoHor {
   flex: 0, 0, auto;
-  justified: center;
   height: min(560px, 75vh);
   width: auto;
   aspect-ratio: 16 / 9;
-  max-height: 75v;
+  max-height: 75vh;
   border: 0;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
