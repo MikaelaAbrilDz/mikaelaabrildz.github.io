@@ -197,7 +197,6 @@ body {
 /* Each image is a carousel slide */
 .carousel img {
   flex: 0, 0, auto;
-  justified: center;
   height: min(560px, 75vh);
   width: auto;
   aspect-ratio: 9 / 16;
