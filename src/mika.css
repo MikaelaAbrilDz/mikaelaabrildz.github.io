@@ -170,7 +170,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-.carousel-videoVer {
+.carousel videoVer {
   flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
@@ -182,7 +182,7 @@ body {
   transition: transform 0.3s ease;
 }
 
-.carousel-videoHor {
+.carousel videoHor {
   flex: 0, 0, auto;
   height: min(560px, 75vh);
   width: auto;
