@@ -317,8 +317,6 @@ fn carousel_init_script() -> Element(Nil) {
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
           iframe.className = 'carousel videoVer';
 	  iframe.style.aspectRatio = '9 / 16'; 
-	  iframe.height = min(560px, 75vh);
-    	  iframe.width = auto;
 
           img.replaceWith(iframe);
         });
@@ -335,8 +333,6 @@ fn carousel_init_script() -> Element(Nil) {
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
           iframe.className = 'carousel videoHor';
 	  iframe.style.aspectRatio = '16 / 9';
-	  iframe.width = min(400px, 50vh);
-    	  iframe.height = auto;
 
           img.replaceWith(iframe);
         });

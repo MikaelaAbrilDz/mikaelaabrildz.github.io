@@ -172,7 +172,8 @@ body {
 
 .carousel videoVer {
   flex: 0, 0, auto;
-  aspect-ratio: 9 / 16;
+  height: min(560px, 75vh);
+  width: auto;
   max-height: 75vh;
   border: 0;
   border-radius: 12px;
@@ -180,17 +181,17 @@ body {
   transition: transform 0.3s ease;
 }
 
-.carousel videoHor {
-  flex: 0, 0, auto;
-  height: min(560px, 75vh);
-  width: auto;
-  aspect-ratio: 16 / 9;
-  max-height: 75vh;
-  border: 0;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
-}
+    .carousel videoHor {
+        flex: 0, 0, auto;
+        height: auto;
+        width: min(400px, 50vh);
+        aspect-ratio: 16 / 9;
+        max-height: 75vh;
+        border: 0;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease;
+    }
 /* Each image is a carousel slide */
 .carousel img {
   flex: 0, 0, auto;
