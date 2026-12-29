@@ -172,8 +172,6 @@ body {
 
 .carousel videoVer {
   flex: 0, 0, auto;
-  height: min(560px, 75vh);
-  width: auto;
   aspect-ratio: 9 / 16;
   max-height: 75vh;
   border: 0;
