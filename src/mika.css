@@ -184,7 +184,7 @@ body {
 .carousel.videoHor {
   flex: 0 0 auto;
   height: auto;
-  width: min(400px, 50vh);
+  width: min(300px, 50vh);
   aspect-ratio: 16 / 9;
   max-height: 75vh;
   border: 0;
