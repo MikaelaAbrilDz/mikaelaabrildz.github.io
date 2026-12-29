@@ -310,10 +310,9 @@ fn carousel_init_script() -> Element(Nil) {
           var videoId = img.alt.replace('YOUTUBE_SHORT:', '').trim();
 
           var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube.com/embed/' + videoId;
+          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1;
           iframe.title = 'YouTube Short';
           iframe.allowFullscreen = true;
-          iframe.mute = 1;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
           iframe.className = 'carousel videoVer';
 	  iframe.style.aspectRatio = '9 / 16'; 
@@ -326,10 +325,9 @@ fn carousel_init_script() -> Element(Nil) {
           var videoId = img.alt.replace('YOUTUBE_VID:', '').trim();
 
           var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube.com/embed/' + videoId;
+          iframe.src = 'https://www.youtube.com/embed/' + videoId + '?mute=1;
           iframe.title = 'YouTube Vid';
           iframe.allowFullscreen = true;
-          iframe.mute = 1;
           iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
           iframe.className = 'carousel videoHor';
 	  iframe.style.aspectRatio = '16 / 9';
