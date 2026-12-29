@@ -161,7 +161,6 @@ body {
 
 .carousel iframe {
   flex: 0, 0, auto;
-  justified: center;
   height: min(560px, 75vh);
   width: auto;
   max-height: 75vh;
